@@ -1,7 +1,7 @@
 ##How to Install##
 
 ###Cabal###
-You can download cabal [here](https://www.haskell.org/cabal/download.html).
+You need cabal to compile and run all Loki files. You can download cabal [here](https://www.haskell.org/cabal/download.html).
 
 Use the following commands to setup cabal `>? cabal sandbox init` -> `>? cabal install`
 
