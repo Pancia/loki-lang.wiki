@@ -1,7 +1,7 @@
 ##Basics##
 Usage: cabal run -- [OPTION]
 
-If exe: loki [OPTION]
+If exe is named loki: ./loki [OPTION]
 
 Example: cabal run -- -c -t py -i asdf.loki -o asdf.out.js
 
